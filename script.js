@@ -1,1 +1,1 @@
-// JavaScript file
+alert("Hi");
