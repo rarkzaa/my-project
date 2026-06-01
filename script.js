@@ -1,1 +1,2 @@
-// JavaScript file
+console.log("Hello");
+alert("Hi");
